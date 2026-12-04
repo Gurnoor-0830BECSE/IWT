@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Transforms, Transitions and Animations</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #F6EFE6;
+      color: #3A2318;
+      max-width: 740px;
+      margin: 60px auto;
+      padding: 0 24px;
+      line-height: 1.6;
+    }
+    h1 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: 2rem;
+      margin: 0 0 6px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #D8C5B0;
+    }
+    p { color: #7C5C49; margin: 10px 0 32px; }
+    .demo {
+      display: inline-block;
+      margin: 12px 16px 12px 0;
+      padding: 26px 24px;
+      color: #FFFDF9;
+      background: #4A2C20;
+      border-radius: 12px;
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+    .transform:hover { transform: rotate(8deg) scale(1.08); }
+    .transition {
+      background: #8B5E3C;
+      transition: transform .4s ease, background .4s ease;
+    }
+    .transition:hover { transform: translateY(-12px); background: #2D1810; }
+    .animated {
+      background: #C49A6C;
+      color: #2D1810;
+      animation: float 2s ease-in-out infinite alternate;
+    }
+    @keyframes float { from { transform: translateY(0); } to { transform: translateY(-18px); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <h1>CSS Visual Effects</h1>
+  <p>Move the pointer over the first two boxes to see their effects.</p>
+  <div class="demo transform">Transform: rotate + scale</div>
+  <div class="demo transition">Transition: hover effect</div>
+  <div class="demo animated">Keyframe animation</div>
+</body>
+</html>
