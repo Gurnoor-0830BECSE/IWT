@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #F7F5F0;
+  color: #1C1917;
+  max-width: 640px;
+  margin: 48px auto;
+  padding: 0 24px;
+  line-height: 1.65;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 1.85rem;
+  color: #1C1917;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #DCD5C9;
+  margin-bottom: 24px;
+}
+
+.external {
+  color: #9B1C24;
+  font-weight: 600;
+  font-style: italic;
+}
