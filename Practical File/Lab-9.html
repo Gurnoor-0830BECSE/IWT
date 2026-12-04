@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP Student Self-Service Portal</title>
+</head>
+<body style="background-color: #F7F7F5; color: #1E232A; font-family: sans-serif; padding: 32px; line-height: 1.65; max-width: 820px; margin: auto;">
+    <header style="margin-bottom: 16px;">
+        <h1 style="color: #9B1C24; margin: 0 0 6px 0;">Chitkara Student Self-Service Portal</h1>
+        <p style="margin: 0 0 14px 0; color: #4A5568;">Welcome, <strong>Gurnoor Singh</strong> (B.E. CSE - Batch 2026)</p>
+        <nav style="background-color: #EFECE6; padding: 10px 14px; border-left: 3px solid #9B1C24;">
+            <a href="#dashboard" style="color: #9B1C24; text-decoration: none; font-weight: bold; margin-right: 10px;">Dashboard</a> |
+            <a href="#attendance" style="color: #9B1C24; text-decoration: none; font-weight: bold; margin: 0 10px;">Attendance</a> |
+            <a href="#leave" style="color: #9B1C24; text-decoration: none; font-weight: bold; margin: 0 10px;">Apply Leave</a> |
+            <a href="#support" style="color: #9B1C24; text-decoration: none; font-weight: bold; margin-left: 10px;">Help Desk</a>
+        </nav>
+    </header>
+
+    <hr style="border: 0; border-top: 1px solid #DCDAD3; margin: 22px 0;">
+
+    <main>
+        <section id="dashboard" style="margin-bottom: 24px;">
+            <h2 style="color: #9B1C24; margin-top: 0;">Academic Progress Overview</h2>
+            <p id="attendance" style="margin-bottom: 16px;">
+                <label for="att_bar"><strong>Overall Semester Attendance (85%):</strong></label><br>
+                <meter id="att_bar" value="85" min="0" max="100" low="75" style="width: 260px; height: 18px; margin-top: 4px;">88%</meter>
+            </p>
+            <p>
+                <label for="lab_prog"><strong>Practical File Completion (6/10 Labs):</strong></label><br>
+                <progress id="lab_prog" value="60" max="100" style="width: 260px; height: 18px; margin-top: 4px;">60%</progress>
+            </p>
+        </section>
+
+        <hr style="border: 0; border-top: 1px solid #DCDAD3; margin: 22px 0;">
+
+        <section id="leave">
+            <h2 style="color: #9B1C24; margin-top: 0;">Quick Duty / Medical Leave Application</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="leave_type"><strong>Leave Category:</strong></label><br>
+                    <select id="leave_type" name="leave_type" required style="padding: 6px 8px; margin-top: 4px; border: 1px solid #CBD5E0; background-color: #FFFFFF;">
+                        <option value="">-- Choose Category --</option>
+                        <option value="medical">Medical Leave</option>
+                        <option value="duty">Event / Duty Leave</option>
+                        <option value="personal">Personal Emergency</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="leave_date"><strong>Date of Absence:</strong></label><br>
+                    <input type="date" id="leave_date" name="leave_date" required style="padding: 6px 8px; margin-top: 4px; border: 1px solid #CBD5E0; background-color: #FFFFFF;">
+                </p>
+                <p>
+                    <label for="reason"><strong>Brief Reason:</strong></label><br>
+                    <textarea id="reason" name="reason" rows="3" cols="40" required placeholder="State your reason clearly..." style="padding: 8px; margin-top: 4px; border: 1px solid #CBD5E0; background-color: #FFFFFF; font-family: sans-serif;"></textarea>
+                </p>
+                <button type="submit" style="background-color: #9B1C24; color: #FFFFFF; border: none; padding: 8px 16px; font-weight: bold; cursor: pointer; margin-right: 8px;">Submit Leave Request</button>
+                <button type="reset" style="background-color: #E2E8F0; color: #1E232A; border: none; padding: 8px 16px; cursor: pointer;">Cancel</button>
+            </form>
+            <p style="margin-top: 16px; color: #4A5568; font-size: 0.92em;"><strong>System Feedback:</strong> <em>All fields marked are mandatory. Applications are processed within 24 hours.</em></p>
+        </section>
+    </main>
+
+    <hr style="border: 0; border-top: 1px solid #DCDAD3; margin: 24px 0 16px 0;">
+
+    <footer id="support" style="color: #5A6577; font-size: 0.9em;">
+        <p style="margin: 0;">Need assistance? Contact IT Helpdesk at support@chitkara.edu.in</p>
+    </footer>
+</body>
+</html>

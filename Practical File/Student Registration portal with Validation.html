@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Student Registration Form</title>
+    <style>
+        body {
+            background-color: bisque;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        fieldset {
+            background-color: #db8585;
+            border: 1px solid #db8585;
+            border-radius: 8px;
+            padding: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+    </style>
+</head>
+<body>
+    <form action="#" method="post">
+        <fieldset>
+            <legend><strong>STUDENT REGISTRATION PORTAL (WITH VALIDATION)</strong></legend>
+
+            <p>
+                <label for="fullname"><strong>Full Name:</strong></label><br>
+                <input type="text" id="fullname" name="fullname" required minlength="3" maxlength="50" placeholder="Minimum 3 characters">
+            </p>
+
+            <p>
+                <label for="rollno"><strong>University Roll Number (10 Digits):</strong></label><br>
+                <input type="text" id="rollno" name="rollno" required pattern="[0-9]{10}" title="Roll number must be exactly 10 digits" placeholder="e.g., 2610990001">
+            </p>
+
+            <p>
+                <label for="email"><strong>Official University Email:</strong></label><br>
+                <input type="email" id="email" name="email" required placeholder="username@chitkara.edu.in">
+            </p>
+
+            <p>
+                <label for="phone"><strong>Mobile Number:</strong></label><br>
+                <input type="tel" id="phone" name="phone" required pattern="[6-9][0-9]{9}" title="Enter a valid 10-digit Indian mobile number" placeholder="9999988867">
+            </p>
+
+            <p>
+                <label for="age"><strong>Age (Years):</strong></label><br>
+                <input type="number" id="age" name="age" required min="17" max="25" value="18">
+            </p>
+
+            <p>
+                <label for="sem"><strong>Current Semester:</strong></label><br>
+                <input type="number" id="sem" name="sem" required min="1" max="8" value="1">
+            </p>
+
+            <p>
+                <label for="password"><strong>Create Password (8 to 16 characters):</strong></label><br>
+                <input type="password" id="password" name="password" required minlength="8" maxlength="16">
+            </p>
+
+            <p>
+                <button type="submit"><em>SUBMIT REGISTRATION</em></button>
+                <button type="reset"><em>RESET</em></button>
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
