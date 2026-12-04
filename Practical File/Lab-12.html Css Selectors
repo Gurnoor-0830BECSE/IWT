@@ -12,8 +12,7 @@
       max-width: 680px;
       margin: 44px auto;
       padding: 0 24px;
-    } /* inherited by children */
-
+    } 
     h1 {
       font-family: Georgia, serif;
       color: #1B365D;
@@ -21,7 +20,7 @@
       font-weight: normal;
       letter-spacing: -0.4px;
       margin-bottom: 20px;
-    } /* element selector */
+    }
 
     h2 {
       font-family: Georgia, serif;
@@ -36,7 +35,7 @@
 
     .skill {
       color: #2E6F40;
-    } /* class selector */
+    }
 
     #name {
       font-family: Georgia, serif;
@@ -44,13 +43,13 @@
       font-weight: bold;
       color: #1B365D;
       margin: 0 0 6px 0;
-    } /* ID selector */
+    } 
 
     a[target="_blank"] {
       color: #6B3FA0;
       text-decoration: none;
       border-bottom: 1px dashed #6B3FA0;
-    } /* attribute selector */
+    } 
 
     ul {
       padding-left: 20px;
@@ -66,7 +65,7 @@
       padding: 3px 10px;
       border-radius: 4px;
       display: inline-block;
-    } /* combined selector */
+    }
 
     p.skill {
       border-left: 3px solid #2E6F40;
@@ -76,20 +75,20 @@
       padding-bottom: 4px;
     }
 
-    /* Specificity demo */
+    
     p {
       color: #2B5B84;
       margin: 8px 0;
-    } /* specificity 0,0,1 */
+    } 
 
     .demo {
       color: #C86D1F;
-    } /* specificity 0,1,0 */
+    } 
 
     #demo1 {
       color: #B8293D;
       font-weight: 600;
-    } /* specificity 1,0,0 (wins) */
+    } 
 
     .card {
       border: 1px solid #D8D0C1;
