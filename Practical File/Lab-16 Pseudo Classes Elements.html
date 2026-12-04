@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Pseudo Classes and Elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #F8F7F4;
+      color: #1E1E1E;
+      max-width: 640px;
+      margin: 44px auto;
+      padding: 0 24px;
+      line-height: 1.7;
+    }
+    h1 {
+      font-size: 1.75rem;
+      font-weight: 600;
+      border-bottom: 1px solid #DCDAD3;
+      padding-bottom: 10px;
+      margin-bottom: 22px;
+    }
+    h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-top: 28px;
+      color: #333333;
+    }
+    a { color: #8B1E24; text-decoration: none; }
+    a:hover { color: #C0392B; text-decoration: underline; }
+    a:visited { color: #6B3FA0; }
+    input {
+      border: 1px solid #C8C6BE;
+      background: #FFFFFF;
+      padding: 6px 10px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+    input:focus { outline: 2px solid #8B1E24; border-color: #8B1E24; }
+    ul { padding-left: 20px; }
+    li { padding: 3px 8px; }
+    li:first-child { font-weight: bold; }
+    li:nth-child(even) { background: #EFECE6; }
+    .notice::before { content: "Note: "; color: #8B1E24; font-weight: bold; }
+    .quote::after { content: " — End of quote"; color: #666666; font-style: italic; }
+    p::first-letter { font-size: 1.75em; font-weight: bold; color: #8B1E24; }
+    ::selection { background: #E8D5D7; color: #1E1E1E; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Classes and Pseudo-Elements</h1>
+  <p><a href="https://developer.mozilla.org/" target="_blank">Hover over or visit this link</a></p>
+  <p>
+    <label for="search">Click inside this input:</label>
+    <input id="search" type="text" placeholder="Focus state example">
+  </p>
+  <h2>List Styling</h2>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>Bootstrap</li>
+  </ul>
+  <p class="notice">This text is preceded by generated content using ::before.</p>
+  <p class="quote">CSS makes webpages easier to style.</p>
+</body>
+</html>
