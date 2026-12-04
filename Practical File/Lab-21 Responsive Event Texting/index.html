@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive College Event</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #F7F5F0;
+      color: #1C1917;
+      line-height: 1.65;
+    }
+    header {
+      text-align: center;
+      padding: 52px 24px;
+      background: #1C1917;
+      color: #FAF9F6;
+      border-bottom: 3px solid #9B1C24;
+    }
+    header h1 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      font-size: clamp(2rem, 4vw, 2.9rem);
+      letter-spacing: -0.4px;
+      margin: 0 0 8px;
+    }
+    header p {
+      margin: 0;
+      color: #D4AF37;
+      font-size: 0.9rem;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+    }
+    main {
+      max-width: 1020px;
+      margin: 0 auto;
+      padding: 44px 24px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 36px;
+      align-items: center;
+      background: #FFFDF9;
+      padding: 32px;
+      border-radius: 14px;
+      border: 1px solid #E5DFD5;
+      box-shadow: 0 12px 30px rgba(28, 25, 23, 0.06);
+      margin-bottom: 48px;
+    }
+    .hero svg {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+    .hero h2, #schedule h2 {
+      font-family: Georgia, serif;
+      font-weight: normal;
+      color: #1C1917;
+      margin-top: 0;
+    }
+    .hero h2 { font-size: 1.85rem; margin-bottom: 12px; }
+    .hero p { color: #57534E; margin-bottom: 24px; }
+    .button {
+      display: inline-block;
+      padding: 12px 26px;
+      background: #9B1C24;
+      color: #FFFDF9;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    .button:hover { background: #7A141B; transform: translateY(-2px); }
+    #schedule h2 {
+      font-size: 1.65rem;
+      margin-bottom: 22px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid #DCD5C9;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .cards article {
+      background: #FFFDF9;
+      padding: 24px;
+      border-radius: 12px;
+      border: 1px solid #E5DFD5;
+      border-top: 3px solid #9B1C24;
+      box-shadow: 0 6px 18px rgba(28, 25, 23, 0.04);
+      transition: transform 0.25s ease;
+    }
+    .cards article:hover { transform: translateY(-4px); }
+    .cards h3 {
+      font-family: Georgia, serif;
+      color: #9B1C24;
+      font-size: 1.25rem;
+      margin: 0 0 6px;
+    }
+    .cards p { margin: 0; color: #44403C; }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      background: #1C1917;
+      color: #A8A29E;
+      font-size: 0.9rem;
+      margin-top: 40px;
+    }
+    @media (max-width: 768px) {
+      .hero { grid-template-columns: 1fr; padding: 22px; gap: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Innovation Fest 2026</h1>
+    <p>Imagine • Build • Share</p>
+  </header>
+
+  <main>
+    <section class="hero">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Innovation Fest abstract event artwork">
+        <rect width="640" height="360" fill="#1C1917"/>
+        <circle cx="480" cy="90" r="140" fill="#9B1C24" opacity="0.85"/>
+        <circle cx="190" cy="280" r="170" fill="#3A2318"/>
+        <circle cx="460" cy="260" r="65" fill="none" stroke="#D4AF37" stroke-width="2"/>
+        <text x="48" y="175" fill="#F7F5F0" font-family="Georgia, serif" font-size="34">Innovation Fest</text>
+        <text x="50" y="210" fill="#D4AF37" font-family="Arial, sans-serif" font-size="14" letter-spacing="4">2026 EDITION</text>
+      </svg>
+      <div>
+        <h2>Explore New Ideas</h2>
+        <p>Join student demonstrations, workshops and project showcases.</p>
+        <a class="button" href="#schedule">View Schedule</a>
+      </div>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <div class="cards">
+        <article>
+          <h3>10:00 AM</h3>
+          <p>Opening session</p>
+        </article>
+        <article>
+          <h3>11:30 AM</h3>
+          <p>Project showcase</p>
+        </article>
+        <article>
+          <h3>2:00 PM</h3>
+          <p>Hands-on workshop</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Contact: events@example.edu</p>
+  </footer>
+</body>
+</html>
