@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Portal - Chitkara University</title>
+</head>
+<body style="background-color: #F6F6F4; color: #222222; font-family: sans-serif; padding: 36px 24px; line-height: 1.65; max-width: 760px; margin: auto;">
+    <a href="#main-content" tabindex="1" style="color: #555555; font-size: 0.85em;">Skip to Main Content</a>
+
+    <header role="banner" style="margin-top: 14px; margin-bottom: 16px;">
+        <img src="https://www.chitkara.edu.in/cu-logo.webp" alt="Chitkara University Official Emblem" width="140" height="50" style="margin-bottom: 8px;">
+        <h1 style="font-size: 1.6em; font-weight: 600; margin: 0; color: #111111;">Accessible Student Information Portal</h1>
+    </header>
+
+    <nav role="navigation" aria-label="Primary Portal Navigation" style="margin: 14px 0;">
+        <ul style="list-style: none; padding: 0; margin: 0;">
+            <li style="display: inline; margin-right: 16px;"><a href="#main-content" tabindex="2" style="color: #8B1E24; text-decoration: none;">Announcements</a></li>
+            <li style="display: inline; margin-right: 16px;"><a href="#feedback-section" tabindex="3" style="color: #8B1E24; text-decoration: none;">Accessibility Feedback</a></li>
+            <li style="display: inline;"><a href="#footer-info" tabindex="4" style="color: #8B1E24; text-decoration: none;">Contact Accessibility Cell</a></li>
+        </ul>
+    </nav>
+
+    <hr style="border: 0; border-top: 1px solid #DDDDD8; margin: 20px 0;">
+
+    <main id="main-content" role="main">
+        <section aria-labelledby="notice-heading" style="margin-bottom: 28px;">
+            <h2 id="notice-heading" style="font-size: 1.2em; color: #111111; margin-bottom: 10px;">Important Examination Notice</h2>
+            <ol style="padding-left: 20px; margin: 0 0 12px 0;">
+                <li style="margin-bottom: 6px;">28 Nov 2026 (Saturday) 12:20 pm - 01:20 pm — 26APS1101 - Linear Algebra and Calculus</li>
+                <li>28 Nov 2026 (Saturday) 02:40 pm - 03:40 pm — 26CSE0107 - Fundamentals of Computer Science</li>
+            </ol>
+            <p style="margin: 0; color: #555555; font-size: 0.95em;">The final schedule will be released by the CSE Exams Cell.</p>
+        </section>
+
+        <section id="feedback-section" aria-labelledby="form-heading">
+            <h2 id="form-heading" style="font-size: 1.2em; color: #111111; margin-bottom: 10px;">Request Exam Accommodation</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="student_name">Student Full Name (Required):</label><br>
+                    <input type="text" id="student_name" name="student_name" required aria-required="true" tabindex="5" style="padding: 6px 8px; margin-top: 4px; width: 280px; border: 1px solid #BBBBBB; background-color: #FFFFFF;">
+                </p>
+                <p>
+                    <label for="assist_type">Required Assistive Support:</label><br>
+                    <select id="assist_type" name="assist_type" aria-label="Select Assistive Support Type" tabindex="6" style="padding: 6px 8px; margin-top: 4px; width: 298px; border: 1px solid #BBBBBB; background-color: #FFFFFF;">
+                        <option value="none">No Special Requirement</option>
+                        <option value="screen_reader">Screen Reader Software</option>
+                        <option value="high_contrast">Large Font / High Contrast Display</option>
+                        <option value="extra_time">Extra Examination Time</option>
+                    </select>
+                </p>
+                <p>
+                    <button type="submit" tabindex="7" style="padding: 6px 14px; border: 1px solid #222222; background-color: #222222; color: #FFFFFF; cursor: pointer;">Submit Accommodation Request</button>
+                </p>
+                <div role="status" aria-live="polite" style="color: #555555; font-size: 0.9em;">
+                    <p style="margin: 0;">Status: Ready to submit your accommodation preferences using Enter or Spacebar.</p>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <hr style="border: 0; border-top: 1px solid #DDDDD8; margin: 24px 0 16px 0;">
+
+    <footer id="footer-info" role="contentinfo" style="color: #555555; font-size: 0.9em;">
+        <p style="margin: 0;">Chitkara University Student Welfare &amp; Accessibility Cell | Helpline: 01762-507084</p>
+    </footer>
+</body>
+</html>
